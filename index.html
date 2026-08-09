@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daisy Machine</title>
+<meta name="description" content="A Daisy Machine is a new kind of computer — a radical inversion of the computational paradigm, because the intelligence is not in the machine. It is in people.">
+<meta property="og:title" content="The Daisy Machine">
+<meta property="og:type" content="website">
+<meta property="og:description" content="A new kind of computer: the intelligence lies in the people. The machine only routes and remembers. What will your community compute?">
+<meta property="og:image" content="poster.jpg">
+<style>
+  :root{
+    --paper:#f7f4ee; --ink:#1b1a17; --muted:#6b6760; --line:#e0dacd;
+    --accent:#285e4f;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:ui-serif,Georgia,"Times New Roman",serif;
+    font-size:19px; line-height:1.65;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:44rem; margin:0 auto; padding:0 1.5rem}
+  .mast{padding:3.5rem 0 0}
+  .mast p{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.8rem;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin:0}
+  section{padding:2.6rem 0 0}
+  h1{font-size:clamp(2rem,6vw,3rem); line-height:1.05; margin:0 0 1rem; font-weight:600; letter-spacing:-.02em}
+  section p{font-size:1.15rem; line-height:1.55; margin:0; max-width:40rem}
+  section p em{color:var(--accent); font-style:italic}
+  section p strong{font-weight:600}
+  .film{max-width:64rem; margin:3.5rem auto 0; padding:0 1.5rem}
+  video{width:100%; height:auto; display:block; border-radius:8px;
+    border:3px solid var(--ink); background:#000;
+    box-shadow:0 18px 50px -18px rgba(27,26,23,.45)}
+  .caption{color:var(--muted); font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; margin:.9rem 0 0; text-align:center}
+  footer{padding:3.5rem 0 5rem; color:var(--muted); font-size:.95rem; margin-top:3rem}
+  footer .inner{max-width:44rem; margin:0 auto; padding:0 1.5rem; border-top:1px solid var(--line); padding-top:2rem}
+  footer .credit{font-size:1.05rem; color:var(--ink); margin:0 0 .5rem}
+  footer p{margin:0}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+
+  <div class="wrap mast">
+    <p>Daisy Machine &middot; Public Computing</p>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <h1>What it is</h1>
+      <p>A Daisy Machine is a new kind of computer &mdash; a radical inversion of the computational paradigm, because the intelligence is not in the machine. <em>It is in people.</em> After the mainframe (the institution&rsquo;s computer) and the personal computer (the individual&rsquo;s), this is the third kind: owned by a community and computed in the community. It holds a neighbourhood&rsquo;s memory, and it carries each question to whoever is likely to know. Person by person, doubt collapses until it becomes an answer. Answers are <strong>found</strong>, never generated.</p>
+    </section>
+
+    <section>
+      <h1>Why it should exist</h1>
+      <p>Because we killed the computational substrate. The notice board, the elder, the knock on a neighbour&rsquo;s door &mdash; that was a working computer made of people, and platforms dissolved it, renting our ordinary life back to us through accounts they can cancel. Now AI is taking the two human ends of knowledge too: generating without ever touching the world, judging on our behalf until our own judgment goes soft. A Daisy Machine is built the other way round: <strong>humans on both ends, the machine confined to the middle.</strong> It cannot hallucinate, and it cannot be demolished &mdash; it is the public library with no building.</p>
+    </section>
+
+    <section>
+      <h1>Who it is for</h1>
+      <p>A place. Not a global audience &mdash; a street, an estate, a centre, the group that already half-runs on favours and lost property. It is for the person who has lost something, found something, or needs to know the thing only a local knows &mdash; and for a community that wants its memory to belong to itself: no app, no account, no sign-up, nothing rented that can be taken away. The first Daisy Machine is being seated now, in a Manchester community.</p>
+    </section>
+  </div>
+
+  <div class="film">
+    <video controls playsinline preload="metadata" poster="poster.jpg" width="1280" height="720" src="public-computing-clerk.mp4"></video>
+    <p class="caption">Public computing &amp; the Clerk &middot; 7 min</p>
+  </div>
+
+  <footer>
+    <div class="inner">
+      <p class="credit">An idea by <a href="https://nzeribe.uk">Ikem Nzeribe</a></p>
+      <p>Manchester &middot; 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
